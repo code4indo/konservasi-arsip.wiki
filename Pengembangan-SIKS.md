@@ -40,9 +40,12 @@ contoh hasil uji kematangan aplikasi Srikandi
 
 Dokumen SIKS  
 https://drive.google.com/file/d/1DEBLJfIOxbN-7RrgRY7g2pELLficqPsT/view?usp=sharing
-URL: https://siks.anri.go.id/login
-username: 
-password:
+
+Akun Login Preservasi
+URL: https://siks.anri.go.id/login   
+username: preservasi.anri 
+password: Password123!
+
 
 
 ### Hasil Uji coba 
