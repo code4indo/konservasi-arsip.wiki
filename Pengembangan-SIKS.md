@@ -52,4 +52,11 @@ password: Password123!
 protokol http di redirect ke domain yang tidak sesuai 
 ketidaksesuaian antara fungsional req dan non-functional-req, contoh hanya bisa login 1 sesi, nyatanya bisa aktif 2 login 
 
+Syarat untuk bisa digunakan oleh Kedeputian Konservasi:
+1. Dokumen serah terima yang ditandatangani 2 belah pihak dengan asumsi semua fungsionalitas telah terpebuhi 
+2. Lolos Quality control yang diwakili oleh nilai kematangan 
+3. Di deploy dilingkungan yang terpecaya dan aman 
+4. lengkap secara fasilitas (bug tracking system, dokumentasi online)
+
+
 
