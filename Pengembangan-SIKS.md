@@ -56,7 +56,7 @@ Syarat untuk bisa digunakan oleh Kedeputian Konservasi:
 1. Dokumen serah terima yang ditandatangani 2 belah pihak dengan asumsi semua fungsionalitas telah terpebuhi 
 2. Lolos Quality control yang diwakili oleh nilai kematangan 
 3. Di deploy dilingkungan yang terpecaya dan aman 
-4. lengkap secara fasilitas (bug tracking system, dokumentasi online)
+4. lengkap secara fasilitas (bug tracking system, dokumentasi (arsitektur sistem) online)
 
 
 
