@@ -27,7 +27,7 @@ Serah terima - Persetujuan
 Permintaan kebutuhan 
 1. dokumentasi online yang lengkap dan berkembang (manual penggunaan, sistem artsitektur), tujuan = kejelasan / tidak ambigu 
 2. bag trackng system (digunakan untuk pelaporan jika terjadi bug /error pada sistem, tracking pengembangan sudah sampai mana?)
-3. perbandingan antara document user requirement yang diminta oleh user dengan hasil pengembangan sistem (checklist) kontrak / penjanjian, jika tidak terpenuhi maka ingkar 
+3. perbandingan antara document user requirement yang diminta oleh user dengan hasil pengembangan sistem (checklist) kontrak / penjanjian, jika tidak terpenuhi maka ingkar --> harus ada bukti setuju / tidak disetujui 
 4. implementasi dilakukan setelah sempurna (syarat)
 5. milestone yang jelas
 6. sinkronisasi dengan program audit dari BRIN 
