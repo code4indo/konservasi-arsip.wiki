@@ -33,4 +33,8 @@ Permintaan kebutuhan
 6. sinkronisasi dengan program audit dari BRIN 
 7. Proof of Concept (PoC) dan Proof of Work (PoW)
 
+Dokumen SIKS
+https://drive.google.com/file/d/1DEBLJfIOxbN-7RrgRY7g2pELLficqPsT/view?usp=sharing
+
+
 
