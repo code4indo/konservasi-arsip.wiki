@@ -33,8 +33,15 @@ Permintaan kebutuhan
 6. sinkronisasi dengan program audit dari BRIN 
 7. Proof of Concept (PoC) dan Proof of Work (PoW)
 
-Dokumen SIKS
+Dokumen SIKS  
 https://drive.google.com/file/d/1DEBLJfIOxbN-7RrgRY7g2pELLficqPsT/view?usp=sharing
+URL: https://siks.anri.go.id/login
+username: 
+password:
 
+
+### Hasil Uji coba 
+protokol http di redirect ke domain yang tidak sesuai 
+ketidaksesuaian antara fungsional req dan non-functional-req, contoh hanya bisa login 1 sesi, nyatanya bisa aktif 2 login 
 
 
