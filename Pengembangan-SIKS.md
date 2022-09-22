@@ -1,4 +1,6 @@
-metodologi pengembangan yang kacau menyebabkan sistem aplikasi useless / tidak bisa digunakan = gagal  
+### Laporan Pengembangan SIKS
+
+metodologi pengembangan yang kacau menyebabkan sistem aplikasi _useless _/ tidak bisa digunakan = gagal  
 bukan hanya pengembangan sistem SIKS
 gambaran pengembangan sistem aplikasi di ANRI = buruk
 
@@ -41,11 +43,11 @@ contoh hasil uji kematangan aplikasi Srikandi
 ### Dokumen SIKS  
 https://drive.google.com/file/d/1DEBLJfIOxbN-7RrgRY7g2pELLficqPsT/view?usp=sharing
 
-Akun Login Preservasi
-URL: https://siks.anri.go.id/login   
-username: preservasi.anri 
-password: Password123!
-
+Akun Login Preservasi  
+URL: https://siks.anri.go.id/login     
+username: preservasi.anri   
+password: Password123!  
+ 
 
 
 ### Hasil Uji coba 
