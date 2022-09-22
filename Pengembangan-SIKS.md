@@ -31,6 +31,11 @@ Permintaan kebutuhan
 4. implementasi dilakukan setelah sempurna (syarat)
 5. milestone yang jelas
 6. sinkronisasi dengan program audit dari BRIN 
+
+![WhatsApp Image 2022-09-22 at 10 57 20 AM](https://user-images.githubusercontent.com/70067620/191655982-492e04a3-2d49-4ca9-a7fa-cc04da1633e5.jpeg)
+
+contoh hasil uji kematangan aplikasi Srikandi 
+
 7. Proof of Concept (PoC) dan Proof of Work (PoW)
 
 Dokumen SIKS  
