@@ -1,5 +1,17 @@
-metodologi pengembangan yang kacau menyebabkan sistem aplikasi useless / tidak bisa digunakan = gagal
+metodologi pengembangan yang kacau menyebabkan sistem aplikasi useless / tidak bisa digunakan = gagal  
 bukan hanya pengembangan sistem SIKS
+gambaran pengembangan sistem aplikasi di ANRI = buruk
+
+
+Prinsip 
+menyelesaikan **VUCA**
+
+
+serah terima bola 
+
+Pusdatin vs User (deputi konservasi)
+
+
 
 ![2022-09-22 10_30_41-Software Development Life Cycle _ Erbis Blog — Mozilla Firefox](https://user-images.githubusercontent.com/70067620/191652226-afb4ed63-b8c4-41e7-a977-10a5b66586e7.png)
 
@@ -10,14 +22,15 @@ bukan hanya pengembangan sistem SIKS
 5. Deployment
 6. Maintenance
 
-
-
 Serah terima - Persetujuan 
 
 Permintaan kebutuhan 
-1
-. dokumentasi online yang lengkap dan berkembang
-2. perbandingan antara document user requirement yang telah ada dengan hasil pengembangan sistem 
-3. implementasi dilakukan setelah sempurna 
+1. dokumentasi online yang lengkap dan berkembang (manual penggunaan, sistem artsitektur), tujuan = kejelasan / tidak ambigu 
+2. bag trackng system (digunakan untuk pelaporan jika terjadi bug /error pada sistem, tracking pengembangan sudah sampai mana?)
+3. perbandingan antara document user requirement yang diminta oleh user dengan hasil pengembangan sistem (checklist) kontrak / penjanjian, jika tidak terpenuhi maka ingkar 
+4. implementasi dilakukan setelah sempurna (syarat)
+5. milestone yang jelas
+6. sinkronisasi dengan program audit dari BRIN 
+7. Proof of Concept (PoC) dan Proof of Work (PoW)
 
 
