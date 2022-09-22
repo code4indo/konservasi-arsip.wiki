@@ -29,7 +29,7 @@ Permintaan kebutuhan
 2. bag trackng system (digunakan untuk pelaporan jika terjadi bug /error pada sistem, tracking pengembangan sudah sampai mana?)
 3. perbandingan antara document user requirement yang diminta oleh user dengan hasil pengembangan sistem (checklist) kontrak / penjanjian, jika tidak terpenuhi maka ingkar --> harus ada bukti setuju / tidak disetujui 
 4. implementasi dilakukan setelah sempurna (syarat)
-5. milestone yang jelas
+5. milestone yang jelas (waktu kapan deployment, kapan uji coba, kapan serah terima)
 6. sinkronisasi dengan program audit dari BRIN 
 
 ![WhatsApp Image 2022-09-22 at 10 57 20 AM](https://user-images.githubusercontent.com/70067620/191655982-492e04a3-2d49-4ca9-a7fa-cc04da1633e5.jpeg)
